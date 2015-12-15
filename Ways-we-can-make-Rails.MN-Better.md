@@ -6,3 +6,4 @@ Use the issues section above to request changes to the site. (I.e., things you'd
 
 If you want to make a change to the web site, clone/fork the repo, make your change and submit a pull request.
 
+If you can think of other ways to make Rails.MN better, write a wiki page, or just add to this one. (Please don't erase someone else's thoughts, though.)
